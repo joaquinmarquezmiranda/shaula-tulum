@@ -149,24 +149,6 @@ export default async function ProductoPage({
               </li>
             ))}
           </ul>
-
-          <p className="eyebrow mt-8">Los colores</p>
-          <div className="mt-2 flex flex-wrap gap-x-4">
-            {p.variantes.map((v) => (
-              <Link
-                key={v.slug}
-                href={`/catalogo/${p.id}?color=${v.slug}`}
-                className="flex items-center gap-2 py-2 text-[13.5px] text-sombra transition-colors hover:text-madera"
-              >
-                <span
-                  className="h-3.5 w-3.5 rounded-full ring-1 ring-inset ring-black/15"
-                  style={{ backgroundColor: v.hex }}
-                  aria-hidden
-                />
-                {v.nombre}
-              </Link>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -224,8 +206,7 @@ export default async function ProductoPage({
       {/* ══ Las otras prendas ══ */}
       {otras.length > 0 && (
         <section className="mt-16 border-t border-arena pt-12">
-          <p className="eyebrow">Lo demás que hacemos</p>
-          <h2 className="display-md mt-1.5 text-[24px] text-tinta">Las otras prendas</h2>
+          <h2 className="display-md text-[24px] text-tinta">Las otras prendas</h2>
           <div className="mt-6 grid grid-cols-2 gap-x-5 gap-y-9 sm:max-w-[36rem]">
             {otras.map((o) => <PrendaCard key={o.id} p={o} />)}
           </div>

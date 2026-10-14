@@ -78,7 +78,7 @@ export default function FormularioProducto({
         </Campo>
 
         <Campo etiqueta="Detalles de confección" ayuda="Uno por renglón. Salen como lista en la ficha.">
-          <textarea name="detalles" defaultValue={p?.detalles?.join("\n")} className={`${CAMPO} min-h-[92px] resize-y`} placeholder={"Cuello mao, sin entretela\nBotones de coco, cosidos a mano"} />
+          <textarea name="detalles" defaultValue={p?.detalles?.join("\n")} className={`${CAMPO} min-h-[92px] resize-y`} placeholder={"Cuello mao, sin entretela\nBotones de madera"} />
         </Campo>
 
         <Campo etiqueta="Cuidado">

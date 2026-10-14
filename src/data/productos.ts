@@ -58,7 +58,7 @@ export type Producto = {
 };
 
 export const CATEGORIAS: { slug: Categoria; nombre: string; descripcion: string }[] = [
-  { slug: "camisas",    nombre: "Camisas",    descripcion: "Algodón, cuello mao o escote en V, botones de coco." },
+  { slug: "camisas",    nombre: "Camisas",    descripcion: "Algodón, cuello mao o escote en V, botones de madera." },
   { slug: "pantalones", nombre: "Pantalones", descripcion: "Pinzas al frente, caída amplia, cintura que no aprieta." },
 ];
 
@@ -148,13 +148,12 @@ export const PRODUCTOS: Producto[] = [
     tono: "#e7dcc2",
     tela: "Algodón",
     descripcion:
-      "La camisa de la casa. Algodón: liviano, con esa arruga suave que no se plancha porque es la tela, no un descuido. Cuello sin entretela — se para solo lo justo — y botones de coco cosidos uno por uno. El corte es holgado en el cuerpo y la manga se arremanga sola.",
+      "La camisa de la casa. Algodón liviano, con una arruga suave que no se plancha porque es parte de la tela. Cuello mao o escote en V según el modelo, y botones de madera. Corte amplio, hombro libre y una manga que se arremanga sola.",
     detalles: [
-      "Cuello sin entretela",
-      "Botones de coco, cosidos a mano",
-      "Manga larga con puño abotonado",
-      "Corte holgado, hombro caído",
-      "Etiqueta tejida en el cuello",
+      "Cuello mao (Kaan y Sian Kaan) o escote en V (Zama)",
+      "Botones de madera",
+      "Manga larga con puño abotonable",
+      "Corte amplio, hombro libre",
     ],
     cuidado: "Lavado a mano o a máquina en frío, con jabón neutro. Secar a la sombra. No necesita plancha: la arruga es de la tela.",
     talles: ["Talla única", "corte amplio, queda bien de M a XL"],
@@ -177,10 +176,10 @@ export const PRODUCTOS: Producto[] = [
     tono: "#cdbe9d",
     tela: "Algodón",
     descripcion:
-      "Pantalón de pinzas, ancho de pierna y liviano. La pinza le da caída sin volumen: cae recto desde la cadera en vez de pegarse. Pretina con botón de coco, presillas y bolsillos a los costados. Es el pantalón para el calor que igual se puede usar a la noche.",
+      "Pantalón de pinzas, ancho de pierna y liviano. La pinza le da caída sin volumen: cae recto desde la cadera en vez de pegarse. Pretina con botón, presillas y bolsillos a los costados. Es el pantalón para el calor que igual se puede usar a la noche.",
     detalles: [
       "Pinzas al frente, caída recta",
-      "Pretina con botón de coco y presillas",
+      "Pretina con botón y presillas",
       "Bolsillos laterales y bolsillo trasero ribeteado",
       "Tiro medio, pierna amplia",
       "Algodón, sin rigidez",
