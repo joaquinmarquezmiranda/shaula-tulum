@@ -58,7 +58,7 @@ export type Producto = {
 };
 
 export const CATEGORIAS: { slug: Categoria; nombre: string; descripcion: string }[] = [
-  { slug: "camisas",    nombre: "Camisas",    descripcion: "Gasa de algodón, cuello mao o escote cruzado, botón de coco." },
+  { slug: "camisas",    nombre: "Camisas",    descripcion: "Algodón, cuello mao o escote en V, botones de coco." },
   { slug: "pantalones", nombre: "Pantalones", descripcion: "Pinzas al frente, caída amplia, cintura que no aprieta." },
 ];
 
@@ -79,8 +79,8 @@ export const ORDENES: { slug: OrdenSlug; nombre: string }[] = [
    toca y la tela que se ve son el mismo color.
    ══════════════════════════════════════════════════════════════ */
 
-/* La camisa vale $1,500. La mostaza de cuello en V es de gasa, una tela
-   más liviana, y va a $1,400: es la única con precio propio. */
+/* Todas las camisas valen $1,500: el precio vive en la prenda y ningún color
+   lo pisa. */
 const CAMISA_VARIANTES: Variante[] = [
   {
     slug: "crudo", nombre: "Crudo", hex: "#e7dcc2",
@@ -105,7 +105,7 @@ const CAMISA_VARIANTES: Variante[] = [
     fotos: ["/media/camisa-terracota-1.jpg", "/media/camisa-terracota-2.jpg"],
     videos: [{ src: "/media/video-camisa-terracota.mp4", poster: "/media/video-camisa-terracota-poster.jpg", previa: "/media/previa-camisa-terracota.mp4" }],
   },
-  { slug: "mostaza",  nombre: "Mostaza",       hex: "#c69210", precio: 1400, fotos: ["/media/camisa-mostaza-1.jpg", "/media/look-atardecer-1.jpg"] },
+  { slug: "mostaza",  nombre: "Mostaza",       hex: "#c69210", fotos: ["/media/camisa-mostaza-1.jpg", "/media/look-atardecer-1.jpg"] },
   {
     slug: "pistacho", nombre: "Verde Pistacho", hex: "#adae70",
     fotos: [
@@ -143,21 +143,21 @@ export const PRODUCTOS: Producto[] = [
   {
     id: "camisa",
     nombre: "Camisa Shaula",
-    subtitulo: "Gasa de algodón, cuello mao",
+    subtitulo: "Algodón, cuello mao o escote en V",
     categoria: "camisas",
     tono: "#e7dcc2",
-    tela: "Gasa de algodón lavada",
+    tela: "Algodón",
     descripcion:
-      "La camisa de la casa, en once colores. Gasa de algodón lavada: liviana, con esa arruga suave que no se plancha porque es la tela, no un descuido. Cuello mao sin entretela — se para solo lo justo — y botones de coco cosidos uno por uno. El corte es holgado en el cuerpo y la manga se arremanga sola.",
+      "La camisa de la casa. Algodón: liviano, con esa arruga suave que no se plancha porque es la tela, no un descuido. Cuello sin entretela — se para solo lo justo — y botones de coco cosidos uno por uno. El corte es holgado en el cuerpo y la manga se arremanga sola.",
     detalles: [
-      "Cuello mao, sin entretela",
+      "Cuello sin entretela",
       "Botones de coco, cosidos a mano",
       "Manga larga con puño abotonado",
       "Corte holgado, hombro caído",
       "Etiqueta tejida en el cuello",
     ],
     cuidado: "Lavado a mano o a máquina en frío, con jabón neutro. Secar a la sombra. No necesita plancha: la arruga es de la tela.",
-    talles: ["S", "M", "L", "XL"],
+    talles: ["Talla única", "corte amplio, queda bien de M a XL"],
     precio: 1500,
     variantes: CAMISA_VARIANTES,
     ambiente: [
@@ -175,7 +175,7 @@ export const PRODUCTOS: Producto[] = [
     subtitulo: "Pinzas al frente, caída amplia",
     categoria: "pantalones",
     tono: "#cdbe9d",
-    tela: "Algodón lavado, textura de arena",
+    tela: "Algodón",
     descripcion:
       "Pantalón de pinzas, ancho de pierna y liviano. La pinza le da caída sin volumen: cae recto desde la cadera en vez de pegarse. Pretina con botón de coco, presillas y bolsillos a los costados. Es el pantalón para el calor que igual se puede usar a la noche.",
     detalles: [
@@ -183,11 +183,11 @@ export const PRODUCTOS: Producto[] = [
       "Pretina con botón de coco y presillas",
       "Bolsillos laterales y bolsillo trasero ribeteado",
       "Tiro medio, pierna amplia",
-      "Algodón lavado, sin rigidez",
+      "Algodón, sin rigidez",
     ],
     cuidado: "Lavado en frío, secado a la sombra. Se ablanda con cada lavada.",
-    talles: ["S", "M", "L", "XL"],
-    precio: 1750,
+    talles: ["Talla única", "cintura ajustable"],
+    precio: 1700,
     variantes: PANTALON_VARIANTES,
     ambiente: ["/media/pantalones-grupo-1.jpg", "/media/pantalones-grupo-2.jpg", "/media/look-arena-1.jpg", "/media/pantalon-crudo-2.jpg"],
     masVendido: true,

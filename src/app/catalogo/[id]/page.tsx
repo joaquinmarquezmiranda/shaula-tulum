@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import GaleriaPrenda from "@/components/GaleriaPrenda";
 import PrendaCard from "@/components/PrendaCard";
 import DatosEstructurados from "@/components/DatosEstructurados";
+import FranjaConfianza from "@/components/FranjaConfianza";
 import { CATEGORIAS, coloresDe, precioDe, videosDe, type Producto } from "@/data/productos";
 import { getProducto, getProductos } from "@/lib/catalogo";
 import { BASE, SITIO, url } from "@/lib/sitio";
@@ -26,13 +27,13 @@ export async function generateMetadata(
     /* La descripción que sale en Google: qué es, de qué está hecha, en qué
        colores y a dónde llega. Debajo de 160 caracteres para que no se
        corte a la mitad. */
-    description: `${p.subtitulo}, en ${p.tela.toLowerCase()}. ${p.variantes.length} colores: ${colores}. Hecha a mano en Tulum, envíos a todo México.`,
+    description: `${p.subtitulo}, en ${p.tela.toLowerCase()}. Colores: ${colores}. Hecha a mano en Valladolid, Yucatán, envíos a todo México.`,
     alternates: { canonical: `/catalogo/${p.id}` },
     openGraph: {
       type: "website",
       url: url(`/catalogo/${p.id}`),
       title: `${p.nombre} · ${SITIO.nombre}`,
-      description: `${p.subtitulo}. ${p.variantes.length} colores teñidos a mano.`,
+      description: `${p.subtitulo}. Hecha a mano en Valladolid, Yucatán.`,
       images: p.variantes.flatMap((v) => v.fotos).slice(0, 4).map((f) => ({ url: f })),
     },
   };
@@ -62,7 +63,7 @@ function comoProducto(p: Producto) {
       name: `${p.nombre} en ${v.nombre}`,
       color: v.nombre,
       material: p.tela,
-      size: p.talles,
+      size: p.talles[0],
       image: v.fotos.map((f) => url(f)),
       url: url(`/catalogo/${p.id}?color=${v.slug}`),
       ...(precioDe(p, v) != null && {
@@ -127,6 +128,8 @@ export default async function ProductoPage({
       </header>
 
       <GaleriaPrenda producto={p} colorInicial={color} />
+
+      <FranjaConfianza className="mt-12" />
 
       {/* ══ La prenda, contada ══ */}
       <section className="mt-16 grid gap-10 border-t border-arena pt-12 md:grid-cols-2 md:gap-14">
@@ -197,7 +200,7 @@ export default async function ProductoPage({
         <section className="mt-16 border-t border-arena pt-12">
           <p className="eyebrow">De cerca</p>
           <h2 className="display-md mt-1.5 text-[24px] text-tinta">
-            {p.nombre}, en el taller y en la calle
+            Más fotos de {p.nombre}
           </h2>
           <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
             {p.ambiente.map((src) => (

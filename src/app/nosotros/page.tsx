@@ -5,37 +5,18 @@ import Image from "next/image";
 export const metadata: Metadata = {
   title: "Quiénes somos — moda lenta hecha a mano en Tulum",
   description:
-    "Shaula Tulum nació en Tulum en 2022: ropa elegante y cómoda de textiles orgánicos, hecha a mano, " +
-    "en colores tierra y en piezas que no se repiten. Moda lenta para el calor del Caribe y de la ciudad.",
+    "Shaula Tulum nació en Tulum en 2022: ropa elegante y cómoda de algodón, hecha a mano en Valladolid, Yucatán. " +
+    "Colores que se fusionan con el entorno, la esencia y el gusto de cada persona. Moda lenta para el calor del Caribe y de la ciudad.",
   alternates: { canonical: "/nosotros" },
   openGraph: { type: "article", url: "/nosotros", title: "Quiénes somos · Shaula Tulum" },
 };
 
-/* Las necesidades que la marca vino a cubrir: por qué existe. */
-const NECESIDADES = [
-  {
-    k: "Elegancia",
-    t: "Elegante porque es cómoda",
-    d: "Una prenda es elegante cuando te sientes bien en ella. Shaula nació para que no haya que elegir entre arreglarse y estar a gusto.",
-  },
-  {
-    k: "Clima",
-    t: "Hecha para el calor y la humedad",
-    d: "Telas que respiran y cortes holgados para el Caribe mexicano, y para el verano de las grandes ciudades, donde el calor aprieta igual.",
-  },
-  {
-    k: "Tiempo",
-    t: "Ropa que no pasa de moda",
-    d: "Un estilo atemporal y versátil: la misma camisa va a la playa, a una cena o a la oficina, y sigue sirviendo dentro de varios veranos.",
-  },
-];
-
 /* Lo que la marca defiende: cómo hace las cosas. */
 const VALORES = [
-  ["Textiles orgánicos", "Trabajamos principalmente con fibras naturales y orgánicas, que respiran, se sienten bien sobre la piel y envejecen con dignidad."],
+  ["Algodón", "Trabajamos con algodón: respira, se siente bien sobre la piel y envejece con dignidad."],
   ["Hecho a mano", "La producción es artesanal: cada prenda pasa por las manos de alguien, y se nota en los detalles."],
   ["Moda lenta", "Proponemos comprar menos y mejor. Consumir de manera consciente es la forma de cuidar el medio ambiente de la contaminación que deja el fast fashion."],
-  ["Piezas que no se repiten", "No hay stock permanente: las prendas, los estilos y las telas van cambiando. Lo que hoy está en el catálogo quizá no vuelva, y eso hace especial cada prenda."],
+  ["Piezas que no se repiten", "Colecciones pequeñas y stock limitado: cuando una pieza se acaba, puede no volver."],
 ];
 
 export default function NosotrosPage() {
@@ -67,41 +48,16 @@ export default function NosotrosPage() {
           </p>
           <p>
             La marca nació en Tulum en 2022 con esa idea: vestir con ropa elegante y
-            confortable a la vez. Trabajamos principalmente con textiles orgánicos y
-            una producción artesanal, hecha a mano.
+            confortable a la vez. Las prendas se elaboran de forma artesanal en
+            Valladolid, Yucatán.
           </p>
           <p>
             Son prendas de estilo atemporal y versátil, que acompañan a quien las
             lleva sin robarle protagonismo. De raíz masculina pero sin etiquetas,
             cualquiera puede hacerlas suyas. Son frescas para el calor y la humedad
             del Caribe mexicano, y también para el ritmo de las grandes ciudades. Los
-            colores tierra invitan a bajar el ritmo y a sentirse parte del entorno.
+            Colores que se fusionan con el entorno, la esencia y el gusto de cada persona.
           </p>
-          <p>
-            Creemos en la moda lenta, el <em>slow fashion</em>: comprar menos, elegir
-            con conciencia y cuidar el medio ambiente frente a la contaminación que
-            deja el <em>fast fashion</em>. Por eso no tenemos stock permanente; las
-            prendas, los estilos y las telas van cambiando, y cada pieza tiene algo
-            de única.
-          </p>
-        </div>
-      </section>
-
-      <section className="border-y border-arena bg-cal-hondo">
-        <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
-          <p className="eyebrow">Por qué existimos</p>
-          <h2 className="display-md mt-1.5 max-w-[24ch] text-[27px] leading-tight text-tinta sm:text-[32px]">
-            Lo que vinimos a resolver.
-          </h2>
-          <div className="mt-8 grid gap-10 sm:grid-cols-3">
-            {NECESIDADES.map((n) => (
-              <div key={n.k}>
-                <p className="eyebrow">{n.k}</p>
-                <h3 className="mt-1.5 font-display text-[21px] leading-snug text-tinta">{n.t}</h3>
-                <p className="mt-2.5 text-[14px] leading-relaxed text-sombra">{n.d}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
@@ -136,24 +92,7 @@ export default function NosotrosPage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
-        <p className="eyebrow">Lo que no hacemos</p>
-        <h2 className="display-md mt-1.5 max-w-[24ch] text-[27px] leading-tight text-tinta sm:text-[32px]">
-          Tres cosas que nos piden y decimos que no.
-        </h2>
-        <div className="mt-8 grid gap-8 sm:grid-cols-3">
-          {[
-            ["Mezclas sintéticas", "Nos piden elastano para que “no se arrugue”. El algodón se arruga; esa es la prueba de que es algodón. Quien no quiera arrugas no quiere esta ropa, y está bien."],
-            ["Producción grande", "Teñir en tandas grandes saldría más barato y todos los colores serían idénticos. Sería otra ropa, así que no."],
-            ["Descuentos de temporada", "El precio es el mismo en enero y en julio. Si algo está caro, está caro siempre; si no, no necesita rebaja."],
-          ].map(([t, d]) => (
-            <div key={t} className="border-t border-arena pt-4">
-              <h3 className="font-display text-[18px] text-tinta">{t}</h3>
-              <p className="mt-2 text-[14px] leading-relaxed text-sombra">{d}</p>
-            </div>
-          ))}
-        </div>
-
-        <div className="mt-12">
+        <div>
           <Link
             href="/catalogo"
             className="inline-flex min-h-12 items-center rounded-full bg-madera px-7 text-[15px] text-cal transition-colors hover:bg-tinta"

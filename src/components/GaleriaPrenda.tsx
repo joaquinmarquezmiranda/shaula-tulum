@@ -4,7 +4,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import BotonWhatsApp from "./BotonWhatsApp";
 import { formatoPrecio, precioDe, type Producto, type Variante } from "@/data/productos";
-import { hayWhatsApp } from "@/lib/sitio";
 
 /* La ficha de una prenda: elegir color y mirarlo.
 
@@ -233,8 +232,7 @@ export default function GaleriaPrenda({
         <dl className="mt-8 divide-y divide-arena border-y border-arena text-[14px]">
           {[
             ["Tela", producto.tela],
-            ["Tallas", producto.talles.join(" · ")],
-            ["Colores", `${producto.variantes.length} tonos`],
+            ["Talla", producto.talles.join(" · ")],
           ].map(([k, v]) => (
             <div key={k} className="flex gap-5 py-3">
               <dt className="w-20 shrink-0 text-sombra">{k}</dt>
@@ -246,36 +244,18 @@ export default function GaleriaPrenda({
         <div className="mt-7 rounded-[3px] border border-arena-hondo bg-cal-hondo px-5 py-5">
           <p className="text-[14px] leading-relaxed text-tinta">
             {precio != null ? (
-              <>
-                <span className="text-[20px] tabular-nums">{formatoPrecio(precio)}</span> — la compra se
-                coordina por contacto directo.
-              </>
+              <span className="text-[20px] tabular-nums">{formatoPrecio(precio)}</span>
             ) : (
-              <>
-                <span className="font-medium">Precio a consultar.</span> Este sitio es un catálogo:
-                no hay compra en línea.
-              </>
-            )}{" "}
-            Escríbenos qué prenda, qué talla y qué color —{" "}
-            <span className="text-tinta">{variante.nombre}</span>, por ejemplo — y lo coordinamos por ahí.
+              <span className="font-medium">Precio a consultar.</span>
+            )}
           </p>
 
           {/* El mensaje va escrito con la prenda y el color que la persona
               está mirando: del otro lado nadie tiene que preguntar "¿cuál?". */}
           <BotonWhatsApp
             className="mt-4 w-full sm:w-auto"
-            mensaje={`Hola, me interesa la ${producto.nombre} en ${variante.nombre}. ${precio != null ? "¿Me pasan las tallas disponibles?" : "¿Me pasan precio y tallas disponibles?"}`}
+            mensaje={`Hola, me interesa ${producto.categoria === "pantalones" ? "el" : "la"} ${producto.nombre} en ${variante.nombre}. ${precio != null ? "¿Está disponible?" : "¿Me pasan el precio y si está disponible?"}`}
           />
-          <a
-            href={`/contacto?prenda=${encodeURIComponent(producto.nombre)}&color=${encodeURIComponent(variante.nombre)}`}
-            className={
-              hayWhatsApp
-                ? "mt-3 flex min-h-11 items-center justify-center text-[14px] text-madera underline underline-offset-4 hover:text-tinta"
-                : "mt-4 flex min-h-12 items-center justify-center rounded-full bg-madera px-6 text-[15px] font-medium text-cal transition-colors hover:bg-tinta sm:inline-flex"
-            }
-          >
-            {hayWhatsApp ? "O escríbenos por correo" : "Consultar por esta prenda"}
-          </a>
         </div>
       </div>
     </div>

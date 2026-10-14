@@ -18,9 +18,9 @@ export const SITIO = {
   /* La frase que aparece bajo el título en Google. Dice qué se vende, de
      qué está hecho y dónde: las tres cosas que alguien escribe al buscar. */
   descripcion:
-    "Camisas y pantalones de gasa de algodón, hechos y teñidos a mano en Tulum. " +
-    "16 colores en tandas cortas. Envíos a todo México.",
-  lema: "Ropa artesanal mexicana de gasa de algodón",
+    "Camisas y pantalones de algodón, hechos a mano en Valladolid, Yucatán. " +
+    "Colecciones pequeñas. Envíos a todo México.",
+  lema: "Ropa artesanal mexicana de algodón",
   instagram: "https://www.instagram.com/shaula_tulum/",
   ciudad: "Tulum",
   region: "Quintana Roo",
@@ -69,7 +69,3 @@ export function whatsappLegible() {
   const resto = n.slice(-10);
   return `+${pais} ${resto.slice(0, 3)} ${resto.slice(3, 6)} ${resto.slice(6)}`;
 }
-
-/* El correo también sale de acá: hoy es de ejemplo y hay que reemplazarlo
-   por el real de la marca. */
-export const CORREO = process.env.NEXT_PUBLIC_CORREO ?? "hola@shaulatulum.mx";

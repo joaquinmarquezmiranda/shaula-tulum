@@ -53,9 +53,6 @@ export default function PrendaCard({ p, prioridad }: { p: Producto; prioridad?: 
               style={{ backgroundColor: v.hex }}
             />
           ))}
-          <span className="ml-1 text-[12.5px] text-sombra">
-            {p.variantes.length} {p.variantes.length === 1 ? "color" : "colores"}
-          </span>
         </div>
       </div>
     </Link>

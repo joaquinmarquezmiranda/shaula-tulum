@@ -14,6 +14,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${BASE}/lifestyle`, lastModified: ahora, changeFrequency: "monthly", priority: 0.6 },
     { url: `${BASE}/nosotros`,  lastModified: ahora, changeFrequency: "yearly",  priority: 0.5 },
     { url: `${BASE}/contacto`,  lastModified: ahora, changeFrequency: "yearly",  priority: 0.6 },
+    { url: `${BASE}/preguntas-frecuentes`, lastModified: ahora, changeFrequency: "yearly", priority: 0.5 },
   ];
 
   const prendas: MetadataRoute.Sitemap = productos.map((p) => ({

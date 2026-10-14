@@ -12,8 +12,7 @@ export default function Footer() {
             <p className="font-display text-[20px] font-medium text-tinta">Shaula Tulum</p>
           </div>
           <p className="medida mt-3 text-[14px] leading-relaxed text-sombra">
-            Camisas y pantalones de gasa de algodón, teñidos a mano en el
-            Caribe mexicano.
+            Camisas y pantalones de algodón, hechos a mano en Valladolid, Yucatán.
           </p>
         </div>
 
@@ -39,6 +38,7 @@ export default function Footer() {
           <ul className="mt-1 text-[14px]">
             <li><Link href="/nosotros" className="block py-2.5 text-sombra transition-colors hover:text-madera">Quiénes somos</Link></li>
             <li><Link href="/lifestyle" className="block py-2.5 text-sombra transition-colors hover:text-madera">Lifestyle</Link></li>
+            <li><Link href="/preguntas-frecuentes" className="block py-2.5 text-sombra transition-colors hover:text-madera">Preguntas frecuentes</Link></li>
             <li><Link href="/contacto" className="block py-2.5 text-sombra transition-colors hover:text-madera">Contacto</Link></li>
             <li>
               <a
@@ -52,8 +52,7 @@ export default function Footer() {
             </li>
           </ul>
           <p className="mt-5 text-[13px] leading-relaxed text-sombra">
-            Este sitio es un catálogo. No hay venta en línea: las prendas se
-            encargan por contacto directo.
+            Compras por WhatsApp. Envíos a todo México.
           </p>
         </div>
       </div>

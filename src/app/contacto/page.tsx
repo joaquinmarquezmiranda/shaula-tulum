@@ -2,13 +2,12 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import FormularioContacto from "@/components/FormularioContacto";
 import BotonWhatsApp from "@/components/BotonWhatsApp";
-import { CORREO, SITIO, enlaceWhatsApp, hayWhatsApp, whatsappLegible } from "@/lib/sitio";
+import { SITIO, enlaceWhatsApp, hayWhatsApp, whatsappLegible } from "@/lib/sitio";
 
 export const metadata: Metadata = {
-  title: "Contacto — encargos y envíos a todo México",
+  title: "Contacto — compras y envíos a todo México",
   description:
-    "Escríbenos qué prenda, qué talla y qué color. Encargos especiales para eventos, " +
-    "visitas al taller de Tulum y envíos a todo México.",
+    "Escríbenos qué prenda y qué color te interesan. Compras por WhatsApp y envíos a todo México.",
   alternates: { canonical: "/contacto" },
   openGraph: { type: "website", url: "/contacto", title: "Contacto · Shaula Tulum" },
 };
@@ -22,7 +21,6 @@ const CANALES = [
     v: whatsappLegible(),
     href: enlaceWhatsApp("Hola, les escribo desde la página de Shaula Tulum."),
   },
-  { k: "Correo", v: CORREO, href: `mailto:${CORREO}` },
   { k: "Instagram", v: "@shaula_tulum", href: SITIO.instagram },
 ].filter(Boolean) as { k: string; v: string; href: string }[];
 
@@ -32,8 +30,7 @@ export default function ContactoPage() {
       <p className="eyebrow">Hablemos</p>
       <h1 className="display-md mt-1.5 text-[32px] text-tinta sm:text-[40px]">Contacto</h1>
       <p className="medida mt-3 text-[15px] leading-relaxed text-sombra">
-        No vendemos por la web. Escríbenos qué prenda quieres, en qué talla y de qué
-        color, y lo coordinamos por WhatsApp o correo.
+        Escríbenos qué prenda y qué color te interesan y lo coordinamos por WhatsApp.
       </p>
 
       <div className="mt-7 flex flex-col gap-3 sm:flex-row">
@@ -53,9 +50,11 @@ export default function ContactoPage() {
       </div>
 
       <div className="mt-12 grid gap-12 lg:grid-cols-[1.4fr_1fr] lg:gap-16">
-        <Suspense fallback={<div className="h-[420px] rounded-[3px] border border-dashed border-arena" />}>
-          <FormularioContacto />
-        </Suspense>
+        {hayWhatsApp && (
+          <Suspense fallback={<div className="h-[420px] rounded-[3px] border border-dashed border-arena" />}>
+            <FormularioContacto />
+          </Suspense>
+        )}
 
         <aside className="space-y-8">
           <div>
@@ -76,22 +75,16 @@ export default function ContactoPage() {
           </div>
 
           <div className="rounded-[3px] border border-arena-hondo bg-cal-hondo px-5 py-5">
-            <p className="eyebrow">El taller</p>
+            <p className="eyebrow">Verlas en persona</p>
             <p className="mt-2 text-[14px] leading-relaxed text-tinta">
-              Carretera Tulum–Boca Paila, km 4<br />
-              Tulum, Quintana Roo, México
+              ¿Quieres ver las prendas antes de comprar? Escríbenos por WhatsApp y
+              te decimos dónde encontrarlas en Tulum.
             </p>
-            <p className="mt-3 text-[13px] leading-relaxed text-sombra">
-              Se puede visitar con cita. Avísanos con un día de anticipación y te
-              mostramos los colores en mano, que es la única forma de elegir un teñido.
-            </p>
-          </div>
-
-          <div>
-            <p className="eyebrow">Encargos especiales</p>
-            <p className="mt-2 text-[14px] leading-relaxed text-sombra">
-              Tallas, cantidades y ropa para eventos. Escríbenos y lo vemos.
-            </p>
+            <BotonWhatsApp
+              className="mt-4 w-full sm:w-auto"
+              texto="Escríbenos por WhatsApp"
+              mensaje="Hola, quiero ver las prendas antes de comprar. ¿Dónde las puedo encontrar en Tulum?"
+            />
           </div>
         </aside>
       </div>

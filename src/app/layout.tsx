@@ -33,9 +33,9 @@ export const metadata: Metadata = {
   applicationName: SITIO.nombre,
   keywords: [
     "ropa artesanal mexicana", "camisas de algodón hechas a mano",
-    "gasa de algodón", "ropa de Tulum", "camisa cuello mao hombre",
+    "ropa de Tulum", "camisa de algodón hombre",
     "pantalón de pinzas algodón",
-    "ropa teñida a mano", "moda artesanal México", "ropa de lino y algodón Tulum",
+    "moda artesanal México", "ropa de algodón Tulum",
   ],
   alternates: { canonical: "/" },
   openGraph: {
@@ -43,13 +43,13 @@ export const metadata: Metadata = {
     siteName: SITIO.nombre,
     locale: "es_MX",
     url: url("/"),
-    title: "Shaula Tulum · Ropa artesanal de gasa de algodón",
+    title: "Shaula Tulum · Ropa artesanal de algodón",
     description: SITIO.descripcion,
     images: [{ url: SITIO.og, width: 1200, height: 630, alt: "Camisas Shaula Tulum en todos sus colores" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shaula Tulum · Ropa artesanal de gasa de algodón",
+    title: "Shaula Tulum · Ropa artesanal de algodón",
     description: SITIO.descripcion,
     images: [SITIO.og],
   },
@@ -85,7 +85,7 @@ const NEGOCIO = {
   knowsLanguage: ["es-MX"],
   makesOffer: {
     "@type": "Offer",
-    itemOffered: { "@type": "Product", name: "Ropa artesanal de gasa de algodón" },
+    itemOffered: { "@type": "Product", name: "Ropa artesanal de algodón" },
   },
 };
 
