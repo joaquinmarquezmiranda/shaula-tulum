@@ -13,6 +13,11 @@ export const BASE =
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
     : "http://localhost:3300");
 
+/* El dominio público, escrito tal cual. Lo usa el mensaje de WhatsApp de
+   cada prenda, que se arma en el navegador: ahí BASE no conoce el dominio
+   de Vercel y caería en localhost. */
+export const DOMINIO = "https://shaulatulum.mx";
+
 export const SITIO = {
   nombre: "Shaula Tulum",
   /* La frase que aparece bajo el título en Google. Dice qué se vende, de

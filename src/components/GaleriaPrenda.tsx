@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import Image from "next/image";
 import BotonWhatsApp from "./BotonWhatsApp";
+import { DOMINIO } from "@/lib/sitio";
 import { formatoPrecio, precioDe, type Producto, type Variante } from "@/data/productos";
 
 /* La ficha de una prenda: elegir color y mirarlo.
@@ -251,10 +252,11 @@ export default function GaleriaPrenda({
           </p>
 
           {/* El mensaje va escrito con la prenda y el color que la persona
-              está mirando: del otro lado nadie tiene que preguntar "¿cuál?". */}
+              está mirando, más el enlace a esa misma foto: del otro lado nadie
+              tiene que preguntar "¿cuál?". */}
           <BotonWhatsApp
             className="mt-4 w-full sm:w-auto"
-            mensaje={`Hola, me interesa ${producto.categoria === "pantalones" ? "el" : "la"} ${producto.nombre} en ${variante.nombre}. ${precio != null ? "¿Está disponible?" : "¿Me pasan el precio y si está disponible?"}`}
+            mensaje={`Hola, vi en la web ${producto.categoria === "pantalones" ? "el" : "la"} ${producto.nombre} en ${variante.nombre} y me gustaría saber más. ${precio != null ? "¿Está disponible?" : "¿Me pasan el precio y si está disponible?"}\n${DOMINIO}/catalogo/${producto.id}?color=${variante.slug}`}
           />
         </div>
       </div>
