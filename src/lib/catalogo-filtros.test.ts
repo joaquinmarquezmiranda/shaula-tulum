@@ -181,17 +181,17 @@ describe("el catálogo real", () => {
 });
 
 describe("precios", () => {
-  it("la camisa vale $1,500, salvo la mostaza de gasa que vale $1,400", () => {
+  it("todas las camisas valen $1,500, incluida la mostaza", () => {
     const camisa = PRODUCTOS.find((p) => p.id === "camisa")!;
     const precio = (slug: string) => precioDe(camisa, camisa.variantes.find((v) => v.slug === slug)!);
     expect(precio("negro")).toBe(1500);
     expect(precio("lila")).toBe(1500);
-    expect(precio("mostaza")).toBe(1400);
+    expect(precio("mostaza")).toBe(1500);
   });
 
   it("el pantalón vale lo mismo en todos los colores", () => {
     const pantalon = PRODUCTOS.find((p) => p.id === "pantalon")!;
-    expect(rangoPrecios(pantalon)).toEqual({ min: 1750, max: 1750 });
+    expect(rangoPrecios(pantalon)).toEqual({ min: 1700, max: 1700 });
   });
 
   it("se escribe en pesos con separador de miles", () => {
