@@ -127,7 +127,7 @@ export default function GaleriaPrenda({
                   fill
                   priority={i === 0}
                   sizes="(max-width: 767px) 100vw, 60vw"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               )}
             </div>
@@ -181,7 +181,7 @@ export default function GaleriaPrenda({
                       alt=""
                       fill
                       sizes="68px"
-                      className="object-cover"
+                      className="object-cover object-top"
                     />
                     {m.tipo === "video" && (
                       <span className="absolute inset-0 flex items-center justify-center bg-tinta/25">
@@ -256,7 +256,7 @@ export default function GaleriaPrenda({
               tiene que preguntar "¿cuál?". */}
           <BotonWhatsApp
             className="mt-4 w-full sm:w-auto"
-            mensaje={`Hola, vi en la web ${producto.categoria === "pantalones" ? "el" : "la"} ${producto.nombre} en ${variante.nombre} y me gustaría saber más. ${precio != null ? "¿Está disponible?" : "¿Me pasan el precio y si está disponible?"}\n${DOMINIO}/catalogo/${producto.id}?color=${variante.slug}`}
+            mensaje={`Hola, vi en la web ${producto.categoria === "camisas" ? "la" : "el"} ${producto.nombre} en ${variante.nombre} y me gustaría saber más. ${precio != null ? "¿Está disponible?" : "¿Me pasan el precio y si está disponible?"}\n${DOMINIO}/catalogo/${producto.id}?color=${variante.slug}`}
           />
         </div>
       </div>

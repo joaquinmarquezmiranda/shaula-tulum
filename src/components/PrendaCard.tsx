@@ -25,7 +25,7 @@ export default function PrendaCard({ p, prioridad }: { p: Producto; prioridad?: 
             fill
             sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
             priority={prioridad}
-            className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.035]"
+            className="object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.035]"
           />
         ) : (
           <MuestraTela tono={p.tono} className="h-full w-full" />

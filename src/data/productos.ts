@@ -9,7 +9,7 @@
    No hay ventas online: esto es un catálogo. La compra se coordina por
    contacto directo. */
 
-export type Categoria = "camisas" | "pantalones";
+export type Categoria = "sets" | "camisas" | "pantalones";
 
 export type Video = {
   src: string;
@@ -58,6 +58,7 @@ export type Producto = {
 };
 
 export const CATEGORIAS: { slug: Categoria; nombre: string; descripcion: string }[] = [
+  { slug: "sets",       nombre: "Sets",       descripcion: "Camisa y short a juego, en lino y algodón." },
   { slug: "camisas",    nombre: "Camisas",    descripcion: "Algodón, cuello mao o escote en V, botones de madera." },
   { slug: "pantalones", nombre: "Pantalones", descripcion: "Pinzas al frente, caída amplia, cintura que no aprieta." },
 ];
@@ -139,7 +140,42 @@ const PANTALON_VARIANTES: Variante[] = [
   { slug: "negro",     nombre: "Negro",       hex: "#1e1d1c", fotos: ["/media/pantalon-negro-1.jpg", "/media/pantalones-grupo-1.jpg", "/media/pantalones-grupo-2.jpg"] },
 ];
 
+/* Set Kaan: camisa Kaan y short a juego, en la misma tela. Se vende como
+   set; cada pieza también se puede pedir por separado (ver descripción). */
+const SET_KAAN_VARIANTES: Variante[] = [
+  {
+    slug: "rayas-azul", nombre: "Rayas Azul", hex: "#4e5761",
+    fotos: [
+      "/media/set-kaan-azul-cuello-2.jpg", "/media/set-kaan-azul-frente.jpg", "/media/set-kaan-azul-mano.jpg",
+      "/media/set-kaan-azul-4.jpg", "/media/set-kaan-azul-5.jpg", "/media/set-kaan-azul-6.jpg",
+    ],
+  },
+];
+
 export const PRODUCTOS: Producto[] = [
+  {
+    id: "set-kaan",
+    nombre: "Set Kaan",
+    subtitulo: "Camisa cuello mao y short a juego, 80% lino",
+    categoria: "sets",
+    tono: "#e7e2d6",
+    tela: "80% lino, 20% algodón",
+    descripcion:
+      "Camisa Kaan y short a juego, en la misma tela: 80% lino y 20% algodón, fresca y liviana para el calor de Tulum. Se usa junto, como set, o cada pieza por separado. Por separado: camisa $1,600 MXN y short $1,200 MXN. Pocas piezas: llegan más en unas dos semanas.",
+    detalles: [
+      "Camisa Kaan: cuello mao y tres botones de madera hasta el pecho",
+      "Manga larga con puño abotonable",
+      "Corte amplio, hombro libre",
+      "Short con cintura elástica y cordón",
+      "Bolsillos laterales",
+    ],
+    cuidado: "Lavar en ciclo de prendas delicadas o a mano. Secar al sol o en secadora a baja temperatura.",
+    talles: ["Talla M–L"],
+    precio: 2600,
+    variantes: SET_KAAN_VARIANTES,
+    ambiente: [],
+    nuevo: true,
+  },
   {
     id: "camisa",
     nombre: "Camisa Shaula",

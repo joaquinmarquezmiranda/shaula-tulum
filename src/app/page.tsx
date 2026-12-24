@@ -98,7 +98,7 @@ export default async function Home() {
       {/* ══ Las prendas ══ */}
       <section className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-20">
         <h2 className="display-md max-w-[20ch] text-[28px] font-medium leading-tight text-tinta sm:text-[38px]">
-          Camisas y pantalones.
+          Sets, camisas y pantalones.
         </h2>
 
         <div className="mt-9 grid gap-x-6 gap-y-10 sm:grid-cols-2">

@@ -149,8 +149,8 @@ describe("contarPorCategoria", () => {
    si una foto se renombra y alguien se olvida de actualizar el archivo, el
    sitio muestra un cuadro roto. Estos tests miran la forma, no el contenido. */
 describe("el catálogo real", () => {
-  it("son las dos prendas de la casa", () => {
-    expect(PRODUCTOS.map((p) => p.id)).toEqual(["camisa", "pantalon"]);
+  it("son las prendas de la casa", () => {
+    expect(PRODUCTOS.map((p) => p.id)).toEqual(["set-kaan", "camisa", "pantalon"]);
   });
 
   it("cada color tiene al menos una foto y un hex de seis dígitos", () => {

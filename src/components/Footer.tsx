@@ -21,6 +21,7 @@ export default function Footer() {
           <ul className="mt-1 text-[14px]">
             {[
               ["/catalogo", "Ver todo"],
+              ["/catalogo?categoria=sets", "Sets"],
               ["/catalogo?categoria=camisas", "Camisas"],
               ["/catalogo?categoria=pantalones", "Pantalones"],
             ].map(([href, txt]) => (

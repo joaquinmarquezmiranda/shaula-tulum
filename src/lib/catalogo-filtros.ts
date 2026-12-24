@@ -25,7 +25,7 @@ export interface Criterios {
 }
 
 /** El orden natural de las prendas: como se viste uno, de arriba abajo. */
-const ORDEN_PRENDA: Categoria[] = ["camisas", "pantalones"];
+const ORDEN_PRENDA: Categoria[] = ["sets", "camisas", "pantalones"];
 
 export function fichas(productos: Producto[]): Ficha[] {
   return productos.flatMap((producto) =>
