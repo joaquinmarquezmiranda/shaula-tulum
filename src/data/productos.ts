@@ -146,8 +146,8 @@ const SET_KAAN_VARIANTES: Variante[] = [
   {
     slug: "rayas-azul", nombre: "Rayas Azul", hex: "#4e5761",
     fotos: [
-      "/media/set-kaan-azul-cuello-2.jpg", "/media/set-kaan-azul-frente.jpg", "/media/set-kaan-azul-mano.jpg",
-      "/media/set-kaan-azul-short.jpg", "/media/set-kaan-azul-4.jpg", "/media/set-kaan-azul-elastico.jpg",
+      "/media/set-kaan-azul-cuello-2.jpg", "/media/set-kaan-azul-short.jpg",
+      "/media/set-kaan-azul-mano.jpg", "/media/set-kaan-azul-espalda.jpg", "/media/set-kaan-azul-elastico-2.jpg",
       "/media/set-kaan-azul-5.jpg", "/media/set-kaan-azul-6.jpg",
     ],
   },
