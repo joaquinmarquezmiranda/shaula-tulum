@@ -147,7 +147,8 @@ const SET_KAAN_VARIANTES: Variante[] = [
     slug: "rayas-azul", nombre: "Rayas Azul", hex: "#4e5761",
     fotos: [
       "/media/set-kaan-azul-cuello-2.jpg", "/media/set-kaan-azul-frente.jpg", "/media/set-kaan-azul-mano.jpg",
-      "/media/set-kaan-azul-4.jpg", "/media/set-kaan-azul-5.jpg", "/media/set-kaan-azul-6.jpg",
+      "/media/set-kaan-azul-short.jpg", "/media/set-kaan-azul-4.jpg", "/media/set-kaan-azul-elastico.jpg",
+      "/media/set-kaan-azul-5.jpg", "/media/set-kaan-azul-6.jpg",
     ],
   },
 ];
@@ -166,7 +167,8 @@ export const PRODUCTOS: Producto[] = [
       "Camisa Kaan: cuello mao y tres botones de madera hasta el pecho",
       "Manga larga con puño abotonable",
       "Corte amplio, hombro libre",
-      "Short con cintura elástica y cordón",
+      "Short: pretina lisa al frente, con botón y cordón para ajustar",
+      "Elástico solo en la parte de atrás: la talla cede un poco sin perder comodidad",
       "Bolsillos laterales",
     ],
     cuidado: "Lavar en ciclo de prendas delicadas o a mano. Secar al sol o en secadora a baja temperatura.",
