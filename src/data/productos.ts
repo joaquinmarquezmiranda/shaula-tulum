@@ -80,7 +80,7 @@ export const ORDENES: { slug: OrdenSlug; nombre: string }[] = [
    toca y la tela que se ve son el mismo color.
    ══════════════════════════════════════════════════════════════ */
 
-/* Todas las camisas valen $1,500: el precio vive en la prenda y ningún color
+/* Todas las camisas valen $1,050: el precio vive en la prenda y ningún color
    lo pisa. */
 const CAMISA_VARIANTES: Variante[] = [
   {
@@ -162,7 +162,7 @@ export const PRODUCTOS: Producto[] = [
     tono: "#e7e2d6",
     tela: "80% lino, 20% algodón",
     descripcion:
-      "Camisa Kaan y short a juego, en la misma tela: 80% lino y 20% algodón, fresca y liviana para el calor de Tulum. Se usa junto, como set, o cada pieza por separado. Por separado: camisa $1,600 MXN y short $1,200 MXN. Pocas piezas: llegan más en unas dos semanas.",
+      "Camisa Kaan y short a juego, en la misma tela: 80% lino y 20% algodón, fresca y liviana para el calor de Tulum. Se usa junto, como set, o cada pieza por separado. Por separado: camisa $1,050 MXN y short $1,200 MXN. Pocas piezas: llegan más en unas dos semanas.",
     detalles: [
       "Camisa Kaan: cuello mao y tres botones de madera hasta el pecho",
       "Manga larga con puño abotonable",
@@ -195,7 +195,7 @@ export const PRODUCTOS: Producto[] = [
     ],
     cuidado: "Lavar en ciclo de prendas delicadas. Se puede secar en secadora en ciclo de prendas delicadas o a la sombra. Se puede planchar o no, como prefieras.",
     talles: ["Talla única", "corte amplio, queda bien de M a XL"],
-    precio: 1500,
+    precio: 1050,
     variantes: CAMISA_VARIANTES,
     ambiente: [
       "/media/camisas-percha-1.jpg", "/media/camisas-percha-2.jpg",
@@ -224,7 +224,7 @@ export const PRODUCTOS: Producto[] = [
     ],
     cuidado: "Lavar en ciclo de prendas delicadas. Secar a baja temperatura.",
     talles: ["Talla única", "cintura ajustable"],
-    precio: 1700,
+    precio: 1050,
     variantes: PANTALON_VARIANTES,
     ambiente: ["/media/pantalones-grupo-1.jpg", "/media/pantalones-grupo-2.jpg", "/media/look-arena-1.jpg", "/media/pantalon-crudo-2.jpg"],
     masVendido: true,
